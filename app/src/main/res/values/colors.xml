@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="CalculatorBackground">#673AB7</color>
+    <color name="CalculatorBackgroundLight">#A881ED</color>
+    <color name="CalculatorBackgroundSelected">#8663AF</color>
+    <color name="CalculatorBackgroundLighter">#CBB0F0</color>
+    <color name="CalculatorText">#FFFFFF</color>
+</resources>
